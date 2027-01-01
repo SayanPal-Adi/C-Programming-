@@ -1,0 +1,12 @@
+## Compiled program and macOS debug symbols
+1.hello
+*.dSYM/
+
+## C build artifacts
+*.o
+*.a
+*.dylib
+
+## macOS metadata
+.DS_Store
+.vscode
